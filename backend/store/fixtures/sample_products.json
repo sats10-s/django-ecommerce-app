@@ -1,0 +1,113 @@
+[
+  {
+    "model": "store.category",
+    "pk": 1,
+    "fields": {
+      "name": "Wearables",
+      "slug": "wearables",
+      "parent": null
+    }
+  },
+  {
+    "model": "store.category",
+    "pk": 2,
+    "fields": {
+      "name": "Desk Setup",
+      "slug": "desk-setup",
+      "parent": null
+    }
+  },
+  {
+    "model": "store.category",
+    "pk": 3,
+    "fields": {
+      "name": "Audio",
+      "slug": "audio",
+      "parent": null
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 1,
+    "fields": {
+      "name": "Aurora Smartwatch",
+      "slug": "aurora-smartwatch",
+      "description": "A polished smartwatch with sleep tracking, exercise presets, and a bright AMOLED display.",
+      "price": "4999.00",
+      "stock": 18,
+      "category": 1,
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80",
+      "created_at": "2026-04-09T08:00:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 2,
+    "fields": {
+      "name": "Nord Desk Lamp",
+      "slug": "nord-desk-lamp",
+      "description": "Warm ambient light for long working sessions with a slim aluminum body and dimmer dial.",
+      "price": "1899.00",
+      "stock": 22,
+      "category": 2,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+      "created_at": "2026-04-09T08:05:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 3,
+    "fields": {
+      "name": "Pulse Noise-Cancel Headphones",
+      "slug": "pulse-noise-cancel-headphones",
+      "description": "Over-ear headphones built for focus, with rich bass and all-day battery life.",
+      "price": "6999.00",
+      "stock": 12,
+      "category": 3,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+      "created_at": "2026-04-09T08:10:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 4,
+    "fields": {
+      "name": "Orbit Mechanical Keyboard",
+      "slug": "orbit-mechanical-keyboard",
+      "description": "A tactile keyboard with hot-swappable switches, compact layout, and soft white backlight.",
+      "price": "5499.00",
+      "stock": 15,
+      "category": 2,
+      "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=900&q=80",
+      "created_at": "2026-04-09T08:15:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 5,
+    "fields": {
+      "name": "Luma Fitness Band",
+      "slug": "luma-fitness-band",
+      "description": "A lightweight band for step tracking, heart rate alerts, and quick health summaries.",
+      "price": "2499.00",
+      "stock": 30,
+      "category": 1,
+      "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?auto=format&fit=crop&w=900&q=80",
+      "created_at": "2026-04-09T08:20:00Z"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 6,
+    "fields": {
+      "name": "Canvas Portable Speaker",
+      "slug": "canvas-portable-speaker",
+      "description": "Portable room-filling sound with fabric finish, splash resistance, and USB-C charging.",
+      "price": "3299.00",
+      "stock": 16,
+      "category": 3,
+      "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=900&q=80",
+      "created_at": "2026-04-09T08:25:00Z"
+    }
+  }
+]
